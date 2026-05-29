@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp">
+
+    <!-- HEADER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📋 Booking Management"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/dark_blue"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/light_gray"
+        android:layout_marginBottom="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- REQUESTS FOR ME -->
+            <TextView
+                android:id="@+id/tvRequestsLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📥 Requests for Me"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="@color/dark_blue"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvNoRequestsForMe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No requests yet."
+                android:textColor="@color/text_gray"
+                android:textSize="13sp"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvRequestsForMe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginBottom="16dp" />
+
+            <!-- BOOKINGS I MADE -->
+            <TextView
+                android:id="@+id/tvMyBookingsLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📋 Bookings I Made"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="@color/dark_blue"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvNoMyBookings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No bookings made yet."
+                android:textColor="@color/text_gray"
+                android:textSize="13sp"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvMyBookings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginBottom="16dp" />
+
+            <!-- HISTORY -->
+            <TextView
+                android:id="@+id/tvHistoryLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📜 History"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="@color/dark_blue"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvNoHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No history yet."
+                android:textColor="@color/text_gray"
+                android:textSize="13sp"
+                android:layout_marginBottom="8dp"
+                android:visibility="gone" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginBottom="16dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

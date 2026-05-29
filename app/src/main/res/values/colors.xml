@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+
+    <color name="sky_blue">#87CEEB</color>
+
+    <color name="light_blue">#6ea8da</color>
+
+    <color name="blue">#2c6cb0</color>
+
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <color name="disabled_gray">#B0B0B0</color>
+    <color name="status_pending">#F9A825</color>   <!-- amber -->
+    <color name="status_approved">#2E7D32</color> <!-- green -->
+    <color name="status_rejected">#C62828</color> <!-- red -->
+    <color name="my_light_gray">#D3D3D3</color>
+    <color name="light_red_bg">#FFEBEE</color>
+
+
+    <!-- Main Colors -->
+    <color name="dark_blue">#1A237E</color>
+    <color name="blue_dark">#1565C0</color>
+    <color name="sky_blue_dark">#0288D1</color>
+    <color name="deep_blue">#0D47A1</color>
+
+    <!-- Background & Surface -->
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="light_blue_bg">#E3F2FD</color>
+    <color name="light_yellow_bg">#FFF8E1</color>
+    <color name="light_red">#FFEBEE</color>
+
+    <!-- Text Colors -->
+    <color name="text_gray">#616161</color>
+    <color name="text_light">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <!-- Status Colors -->
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    <color name="red_dark">#D32F2F</color>
+
+
+
+
+
+</resources>

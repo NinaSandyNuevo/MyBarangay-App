@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- BACK ICON -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Back"
+            app:tint="@color/dark_blue"/>
+
+        <!-- NAME -->
+        <TextView
+            android:id="@+id/tvDetailName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Name"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/dark_blue"
+            android:layout_marginTop="10dp"/>
+
+        <!-- SKILL -->
+        <TextView
+            android:id="@+id/tvDetailSkill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Skill"
+            android:textSize="18sp"
+            android:textColor="@color/sky_blue_dark"
+            android:layout_marginTop="5dp"/>
+
+        <!-- AGE -->
+        <TextView
+            android:id="@+id/tvDetailAge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Age"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="10dp"/>
+
+        <!-- ADDRESS -->
+        <TextView
+            android:id="@+id/tvDetailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Address"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="5dp"/>
+
+        <!-- CONTACT -->
+        <TextView
+            android:id="@+id/tvDetailContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="5dp"/>
+
+        <!-- EDUCATION -->
+        <TextView
+            android:id="@+id/tvDetailEducation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Education"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="5dp"/>
+
+        <!-- AVAILABILITY -->
+        <TextView
+            android:id="@+id/tvDetailAvailability"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Availability"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="5dp"/>
+
+        <!-- BOOK NOW -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBookNow"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Book Now"
+            android:textAllCaps="false"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/blue_dark"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="20dp"/>
+
+        <!-- CANCEL BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Cancel"
+            android:textAllCaps="false"
+            android:textSize="14sp"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/red"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

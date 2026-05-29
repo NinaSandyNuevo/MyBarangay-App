@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281799709302",
+    "project_id": "mybarangay-43bfa",
+    "storage_bucket": "mybarangay-43bfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281799709302:android:0fd1242a4d82f324c50557",
+        "android_client_info": {
+          "package_name": "com.example.mybarangay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzhHUOkcRmFV1qt9W73gFX6D4dl1VoknM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

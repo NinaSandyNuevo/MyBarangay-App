@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyBarangay">
+        <activity
+            android:name=".WorkerBookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookingManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyBookings"
+            android:exported="false" />
+        <activity
+            android:name=".PendingBookingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SkilledWorkerProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorkerDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PendingListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SkillsApprovalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".WorkersDirectoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RecordsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MemberDocumentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PendingDocumentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OfficialAlertsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmergencySOS"
+            android:exported="false" />
+        <activity
+            android:name=".EditAnnouncement"
+            android:exported="false" />
+        <activity
+            android:name=".MemberDetail"
+            android:exported="false" />
+        <activity
+            android:name=".ActiveResidents"
+            android:exported="false" />
+        <activity
+            android:name=".ResidentDetail"
+            android:exported="false" />
+        <activity
+            android:name=".VerifyMembers"
+            android:exported="false" />
+        <activity
+            android:name=".AllAnnouncementsMember"
+            android:exported="false" />
+        <activity
+            android:name=".PostAnnouncement"
+            android:exported="false" />
+        <activity
+            android:name=".AllAnnouncements"
+            android:exported="false" />
+        <activity
+            android:name=".ApplySkills"
+            android:exported="false" />
+        <activity
+            android:name=".LoginPage"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MemberDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".OfficialDashboard"
+            android:exported="false" />
+        <activity
+            android:name=".DocumentFiling"
+            android:exported="false" />
+        <activity
+            android:name=".FindSkills"
+            android:exported="false" />
+    </application>
+
+</manifest>
